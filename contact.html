@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Victory Combat Academy in Orlando. Visit our facility, call us, or fill out our contact form to schedule your free trial class today.">
+    <title>Contact Us | Victory Combat Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">VCA</div>
+                <div class="logo-text">Victory <span>Combat</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Get In Touch</h1>
+        <p>Questions? Ready to start? We're here to help.</p>
+    </section>
+
+    <!-- Contact & Hours Section -->
+    <section class="contact-hours-section">
+        <div class="container">
+            <div class="contact-hours-grid">
+                <!-- Contact Info Card -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">&#128222;</div>
+                    <h3>Call Us</h3>
+                    <p class="contact-card-main"><a href="tel:+14075550147">(407) 555-0147</a></p>
+                    <p class="contact-card-sub">Mon-Fri 9am-8pm, Sat 8am-4pm</p>
+                </div>
+
+                <!-- Email Card -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">&#9993;</div>
+                    <h3>Email Us</h3>
+                    <p class="contact-card-main"><a href="mailto:info@victorycombat.com">info@victorycombat.com</a></p>
+                    <p class="contact-card-sub">We respond within 24 hours</p>
+                </div>
+
+                <!-- Hours Card -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">&#128337;</div>
+                    <h3>Gym Hours</h3>
+                    <p class="contact-card-main">Open 7 Days a Week</p>
+                    <p class="contact-card-sub">Mon-Fri 5:30am-9:30pm</p>
+                </div>
+
+                <!-- Walk In Card -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">&#128694;</div>
+                    <h3>Walk In</h3>
+                    <p class="contact-card-main">No Appointment Needed</p>
+                    <p class="contact-card-sub">Tours available during desk hours</p>
+                </div>
+            </div>
+
+            <!-- Detailed Hours -->
+            <div class="hours-detail">
+                <h3>Full Schedule</h3>
+                <div class="hours-detail-grid">
+                    <div class="hours-detail-card">
+                        <h4>Facility Hours</h4>
+                        <ul>
+                            <li><span>Monday - Friday</span><span>5:30 AM - 9:30 PM</span></li>
+                            <li><span>Saturday</span><span>7:00 AM - 5:00 PM</span></li>
+                            <li><span>Sunday</span><span>9:00 AM - 3:00 PM</span></li>
+                        </ul>
+                    </div>
+                    <div class="hours-detail-card">
+                        <h4>Front Desk</h4>
+                        <ul>
+                            <li><span>Monday - Friday</span><span>9:00 AM - 8:00 PM</span></li>
+                            <li><span>Saturday</span><span>8:00 AM - 4:00 PM</span></li>
+                            <li><span>Sunday</span><span>10:00 AM - 2:00 PM</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gym Interior Image -->
+    <section class="contact-image-section">
+        <div class="container">
+            <div class="contact-feature-image">
+                <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=1200&q=80" alt="Inside Victory Combat Academy training area" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Send a Message Section -->
+    <section class="message-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Send a Message</h2>
+                <p>Fill out the form below and we'll get back to you within 24 hours</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="form-container">
+                <form id="contactForm" class="contact-form-centered" novalidate>
+                    <!-- Name Row -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name <span class="required">*</span></label>
+                            <input
+                                type="text"
+                                id="firstName"
+                                name="firstName"
+                                required
+                                minlength="2"
+                                maxlength="50"
+                                placeholder="John"
+                                autocomplete="given-name"
+                            >
+                            <span class="error-message">Please enter your first name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name <span class="required">*</span></label>
+                            <input
+                                type="text"
+                                id="lastName"
+                                name="lastName"
+                                required
+                                minlength="2"
+                                maxlength="50"
+                                placeholder="Smith"
+                                autocomplete="family-name"
+                            >
+                            <span class="error-message">Please enter your last name</span>
+                        </div>
+                    </div>
+
+                    <!-- Contact Row -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                placeholder="john@example.com"
+                                autocomplete="email"
+                                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                            >
+                            <span class="error-message">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                required
+                                placeholder="(407) 555-0000"
+                                autocomplete="tel"
+                                pattern="[\d\s\-\+\(\)]{10,}"
+                            >
+                            <span class="error-message">Please enter a valid phone number</span>
+                        </div>
+                    </div>
+
+                    <!-- Interest -->
+                    <div class="form-group">
+                        <label for="interest">What brings you to VCA? <span class="required">*</span></label>
+                        <select id="interest" name="interest" required>
+                            <option value="">Select one...</option>
+                            <option value="trial">Book a Free Trial Class</option>
+                            <option value="bjj">Brazilian Jiu-Jitsu</option>
+                            <option value="muaythai">Muay Thai</option>
+                            <option value="boxing">Boxing</option>
+                            <option value="wrestling">Wrestling</option>
+                            <option value="mma">Mixed Martial Arts</option>
+                            <option value="strength">Strength & Conditioning</option>
+                            <option value="kids">Kids Program</option>
+                            <option value="women">Women's Self-Defense</option>
+                            <option value="pricing">Membership & Pricing Info</option>
+                            <option value="other">Other Question</option>
+                        </select>
+                        <span class="error-message">Please select an option</span>
+                    </div>
+
+                    <!-- Experience (Optional) -->
+                    <div class="form-group">
+                        <label for="experience">Experience Level <span class="optional">(optional)</span></label>
+                        <select id="experience" name="experience">
+                            <option value="">Select your experience...</option>
+                            <option value="none">Complete Beginner</option>
+                            <option value="some">Some Experience (trained before)</option>
+                            <option value="intermediate">Intermediate (1-3 years)</option>
+                            <option value="advanced">Advanced (3+ years)</option>
+                        </select>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group">
+                        <label for="message">Your Message <span class="required">*</span></label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            required
+                            minlength="10"
+                            maxlength="1000"
+                            rows="5"
+                            placeholder="Tell us about your goals, ask any questions, or let us know your preferred times for a trial class..."
+                        ></textarea>
+                        <span class="error-message">Please enter a message (at least 10 characters)</span>
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading">Sending...</span>
+                        </button>
+                        <p class="form-note">We respect your privacy. Your information will never be shared.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Us Section -->
+    <section class="visit-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Us</h2>
+                <p>Come see our facility and meet the team</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="visit-content">
+                <div class="visit-info">
+                    <div class="visit-address">
+                        <h3>Victory Combat Academy</h3>
+                        <p class="address-lines">
+                            4521 Champions Way<br>
+                            Orlando, FL 32819
+                        </p>
+                        <p class="address-note">
+                            Located in Champions Plaza, near the intersection of International Drive and Sand Lake Road. Look for our red VCA sign.
+                        </p>
+                    </div>
+
+                    <div class="visit-details">
+                        <div class="visit-detail-item">
+                            <h4>&#128663; Parking</h4>
+                            <p>Free parking available in the rear lot. Additional street parking on Champions Way.</p>
+                        </div>
+                        <div class="visit-detail-item">
+                            <h4>&#128205; Landmarks</h4>
+                            <p>5 minutes from I-4 Exit 74A. Across from Orlando Premium Outlets.</p>
+                        </div>
+                        <div class="visit-detail-item">
+                            <h4>&#128652; First Visit?</h4>
+                            <p>Enter through the main glass doors. Front desk is straight ahead—we'll take care of you from there.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.google.com/?q=4521+Champions+Way+Orlando+FL+32819" target="_blank" rel="noopener" class="btn btn-primary">
+                        Get Directions
+                    </a>
+                </div>
+
+                <!-- Facility Image -->
+                <div class="map-container">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Victory Combat Academy facility exterior" loading="lazy" class="facility-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Start Training?</h2>
+            <p>Your first class is free. No experience necessary. Walk in or call us today.</p>
+            <a href="tel:+14075550147" class="btn">Call (407) 555-0147</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">VCA</div>
+                        <div class="logo-text">Victory <span>Combat</span></div>
+                    </div>
+                    <p>Orlando's premier destination for Mixed Martial Arts and Strength & Conditioning training. Building champions since 2015.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="YouTube">YT</a>
+                        <a href="#" aria-label="Twitter">X</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="programs.html">Brazilian Jiu-Jitsu</a></li>
+                        <li><a href="programs.html">Muay Thai</a></li>
+                        <li><a href="programs.html">Boxing</a></li>
+                        <li><a href="programs.html">Wrestling</a></li>
+                        <li><a href="programs.html">Strength & Conditioning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>4521 Champions Way</li>
+                        <li>Orlando, FL 32819</li>
+                        <li>(407) 555-0147</li>
+                        <li>info@victorycombat.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Victory Combat Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
